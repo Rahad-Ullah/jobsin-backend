@@ -109,7 +109,7 @@ Follow these steps to set up and run the project locally.
    GOOGLE_TRANSLATE_PROJECT_ID=google_translate_project_id
    ```
 
-4. **Launch Server:**
+4. **Launch Dev Server:**
    ```bash
    npm run dev
    # OR
